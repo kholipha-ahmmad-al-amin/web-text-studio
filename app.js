@@ -1,0 +1,1 @@
+const result=document.querySelector('#result');document.querySelector('#run').addEventListener('click',()=>{const a=Number(document.querySelector('#a').value)||0;const b=Number(document.querySelector('#b').value)||0;const c=Number(document.querySelector('#c').value)||0;result.textContent=`Calculated result: ${((a+b)*(1+c/100)).toFixed(2)}`});
